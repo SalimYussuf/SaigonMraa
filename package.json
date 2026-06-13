@@ -1,0 +1,28 @@
+{
+  "name": "saigon-mraa",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "draco-compress": "echo 'Run: gltf-pipeline -i input.glb -o output.glb --draco.compressMeshes'",
+    "ktx2-compress": "echo 'Run: toktx --t2 output.ktx2 input.png'"
+  },
+  "dependencies": {
+    "@babylonjs/core": "^6.49.0",
+    "@babylonjs/havok": "^1.3.5",
+    "cannon-es": "^0.20.0",
+    "howler": "^2.2.4"
+  },
+  "devDependencies": {
+    "@types/howler": "^2.2.11",
+    "fast-check": "^3.22.0",
+    "typescript": "^5.4.5",
+    "vite": "^5.3.1",
+    "vitest": "^1.6.0"
+  }
+}
